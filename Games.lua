@@ -3,4 +3,5 @@ getgenv().Games = {
     [10772631767] = "https://raw.githubusercontent.com/BizcuitMild/PrivateScripts/refs/heads/main/Amulet.lua",
     [10541331578] = "https://raw.githubusercontent.com/BizcuitMild/PrivateScripts/refs/heads/main/PL.lua",
     [10776601124] = "https://raw.githubusercontent.com/BizcuitMild/PrivateScripts/refs/heads/main/SWN.lua",
+    [10772065622] = "https://raw.githubusercontent.com/BizcuitMild/PrivateScripts/refs/heads/main/blRPG.lua",
 }
